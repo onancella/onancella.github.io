@@ -1,0 +1,892 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>泰坦尼克号电影_詹姆斯卡梅隆世纪巨制_沉船爱情灾难史诗</title>
+<meta name="description" content="泰坦尼克号电影专题：从1912年处女航沉没史实到1997年詹姆斯·卡梅隆史诗巨制，全片剧情、幕后制作、经典台词、音乐与观影指南一网打尽。">
+<meta name="keywords" content="泰坦尼克号电影,詹姆斯卡梅隆,泰坦尼克号剧情,我心永恒,沉船电影">
+<meta name="author" content="泰坦尼克号电影">
+<meta property="og:title" content="泰坦尼克号电影_詹姆斯卡梅隆世纪巨制_沉船爱情灾难史诗">
+<meta property="og:description" content="泰坦尼克号电影深度解析：剧情、角色、幕后、经典台词与观影指南。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#10202f;
+  --ink-soft:#3a4c5e;
+  --primary:#0e5c74;
+  --primary-dark:#0a3d4f;
+  --primary-light:#2f8fa8;
+  --accent:#c98a2e;
+  --accent-soft:#f2e2c4;
+  --surface:#f4f8fa;
+  --surface-2:#e6f0f4;
+  --line:#cfdde5;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(14,60,80,.10);
+  --shadow-hover:0 18px 44px rgba(14,60,80,.20);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--surface);
+  line-height:1.8;
+  font-size:clamp(15px,.92rem + .25vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover,a:focus-visible{color:var(--primary-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+h1,h2,h3{line-height:1.35;color:var(--ink);margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,1.1rem + 2.6vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,1rem + 1.4vw,2rem)}
+h3{font-size:clamp(1.05rem,.9rem + .6vw,1.28rem)}
+p{margin:0 0 1em}
+.container{width:min(1120px,92vw);margin-inline:auto}
+
+/* ===== Header / Nav ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1rem,.9rem + .5vw,1.25rem);
+  color:var(--primary-dark);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none;color:var(--primary)}
+.logo .mark{
+  width:32px;height:32px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),var(--primary-light));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--primary);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--primary-dark)}
+.nav-links{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:9px;font-size:.95rem;font-weight:600;color:var(--ink-soft);
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--surface-2);color:var(--primary-dark);text-decoration:none}
+.nav-links a.active{background:var(--primary);color:#fff}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;color:#eaf4f8;overflow:hidden;
+  background:linear-gradient(120deg,#07293a 0%,#0e5c74 55%,#1c7d96 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(255,255,255,.16),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;display:grid;gap:2rem;
+  grid-template-columns:1.15fr .85fr;align-items:center;
+  padding:clamp(2.4rem,5vw,4.4rem) 0;
+}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero .kicker{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  color:#ffe9c4;padding:.24rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero p{color:#d3e7ee;max-width:38em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;cursor:pointer;
+  border:1px solid transparent;font-size:.95rem;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#25170a}
+.btn-primary:hover{background:#dfa044;transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.28);text-decoration:none;color:#25170a}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none;color:#fff}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.2);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* ===== Sections ===== */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{margin-bottom:1.8rem;max-width:60em}
+.section-head .tag{
+  display:inline-block;color:var(--primary);font-weight:800;font-size:.82rem;letter-spacing:2px;
+  text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head h2{margin-bottom:.4em}
+.section-head p{color:var(--ink-soft)}
+.bg-white{background:var(--white)}
+.bg-tint{background:linear-gradient(180deg,var(--surface) 0%,var(--surface-2) 100%)}
+
+/* ===== Stat strip ===== */
+.stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;
+  margin-top:-2.2rem;position:relative;z-index:5;
+}
+.stat{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;box-shadow:var(--shadow);text-align:center;
+}
+.stat strong{display:block;font-size:clamp(1.4rem,1rem+.9vw,1.9rem);color:var(--primary);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* ===== Cards grid ===== */
+.grid-cards{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:var(--primary-light)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.card:hover img{transform:scale(1.04)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card-body h3{margin:0}
+.card-body p{font-size:.93rem;color:var(--ink-soft);margin:0;flex:1}
+.badge{
+  align-self:flex-start;background:var(--accent-soft);color:#7a4d0d;font-size:.76rem;
+  font-weight:700;padding:.16rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+
+/* ===== Timeline ===== */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.4rem;border-left:2px solid var(--primary-light)}
+.timeline li{position:relative;padding:0 0 1.6rem 1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.55rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:3px solid var(--white);box-shadow:0 0 0 2px var(--primary-light);
+}
+.timeline h3{margin:0 0 .2em;font-size:1.05rem}
+.timeline time{font-weight:800;color:var(--primary)}
+.timeline p{font-size:.94rem;color:var(--ink-soft);margin:.3em 0 0}
+
+/* ===== Filter + articles ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--primary-light);color:var(--primary-dark)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-wrap{display:flex;gap:.5rem;flex:1;min-width:200px;max-width:340px}
+.search-wrap input{
+  width:100%;padding:.55rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.92rem;color:var(--ink);background:var(--white);
+}
+.search-wrap input:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px rgba(47,143,168,.2)}
+.hint{font-size:.86rem;color:var(--ink-soft)}
+.article-list{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.article{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  display:flex;flex-direction:column;gap:.55rem;transition:box-shadow .25s,border-color .25s;
+}
+.article:hover{box-shadow:var(--shadow-hover);border-color:var(--primary-light)}
+.article h3{margin:0}
+.article .meta{font-size:.8rem;color:var(--primary);font-weight:700;letter-spacing:.5px}
+.article p{font-size:.93rem;color:var(--ink-soft);margin:0}
+.article .tools{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.6rem}
+.tool{
+  border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:.32rem .78rem;
+  font-size:.84rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.18s;
+}
+.tool:hover{border-color:var(--primary-light);color:var(--primary-dark)}
+.tool.liked{background:#ffe9ec;border-color:#e58a96;color:#a02236}
+.tool.saved{background:#e6f4ef;border-color:#68b39a;color:#146b52}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.2rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-soft);background:var(--white);
+}
+
+/* ===== Quotes / FAQ ===== */
+.quote-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+blockquote{
+  margin:0;background:var(--white);border-left:5px solid var(--accent);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:var(--shadow);font-size:.96rem;color:var(--ink-soft);
+}
+blockquote cite{display:block;margin-top:.7rem;font-style:normal;font-weight:700;color:var(--primary-dark);font-size:.88rem}
+.faq{display:grid;gap:.8rem;max-width:60em}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-item button{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-item button:hover{background:var(--surface-2)}
+.faq-item .plus{color:var(--primary);font-size:1.2rem;transition:transform .25s;flex:0 0 auto}
+.faq-item[data-open="true"] .plus{transform:rotate(45deg)}
+.faq-panel{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease}
+.faq-item[data-open="true"] .faq-panel{max-height:520px;padding:0 1.2rem 1.1rem}
+.faq-panel p{font-size:.94rem;color:var(--ink-soft);margin:0}
+
+/* ===== CTA band ===== */
+.cta{
+  background:linear-gradient(125deg,var(--primary-dark),var(--primary));color:#fff;
+  border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);display:grid;gap:1.2rem;
+  grid-template-columns:1.4fr 1fr;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#cfe6ee;margin:0}
+.cta .btn-primary{justify-self:start}
+
+/* ===== Footer ===== */
+.site-footer{background:#0b2532;color:#a9c4cf;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem;font-size:.9rem}
+.site-footer a{color:#a9c4cf}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ===== Toast & back to top ===== */
+#toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);
+  background:#0b2532;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(14,60,80,.35);opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--primary-dark);transform:translateY(-3px)}
+
+/* ===== Reveal animation ===== */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure img{aspect-ratio:16/9}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;background:var(--white);
+    border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;flex-direction:column;gap:.2rem;
+    box-shadow:0 14px 30px rgba(14,60,80,.14);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.68rem .8rem}
+  .site-header .nav-bar{position:relative}
+  .stats{margin-top:-1.4rem}
+  blockquote{font-size:.94rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="#top" aria-label="泰坦尼克号电影 首页">
+      <span class="mark" aria-hidden="true">T</span>泰坦尼克号电影
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 目录</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#story">影片概览</a></li>
+        <li><a href="#history">沉船史实</a></li>
+        <li><a href="#production">幕后制作</a></li>
+        <li><a href="#music">音乐与台词</a></li>
+        <li><a href="#notes">观影解读</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="kicker">1997 · EPIC · 3小时14分</span>
+        <h1 id="heroTitle">泰坦尼克号电影：跨越世纪的冰海爱情与灾难史诗</h1>
+        <p>《泰坦尼克号》（Titanic）由詹姆斯·卡梅隆执导，以1912年北大西洋那场震惊世界的沉船事件为骨架，用一艘“永不沉没”的巨轮承载阶层、欲望与纯真。影片以近三小时的篇幅，将头等舱的雕花楼梯、三等舱的手风琴与大西洋的冰冷夜色编织成一曲挽歌：当船体断裂入海，留下的是关于勇气、牺牲与自我成全的永恒命题。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#story">进入影片档案</a>
+          <a class="btn btn-ghost" href="#production">查看幕后制作</a>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1500514966906-fe245eea9344?auto=format&fit=crop&w=900&q=70" alt="夜幕下停泊在港湾的白色大型邮轮，表现泰坦尼克号电影中的巨轮意象">
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stats">
+      <div class="stat"><strong>1997</strong><span>北美上映年份</span></div>
+      <div class="stat"><strong>3:14</strong><span>影片时长</span></div>
+      <div class="stat"><strong>11项</strong><span>奥斯卡金像奖</span></div>
+      <div class="stat"><strong>22亿</strong><span>全球票房（美元）</span></div>
+    </div>
+  </div>
+
+  <!-- 影片概览 -->
+  <section id="story" class="bg-white">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Film Profile</span>
+        <h2>泰坦尼克号电影剧情概览</h2>
+        <p>1912年4月10日，泰坦尼克号从英国南安普敦启航。怀揣艺术梦想的贫困青年杰克·道森在码头赢得船票，登船后遇见了被困于虚伪婚约中的贵族少女罗丝·迪威特·布克。一场围绕“你跳我也跳”的相遇，把两个世界的人拉进了同一段四天的命运——也在寒冷的冰海之夜，成为彼此最后的尊严。</p>
+      </div>
+
+      <div class="grid-cards">
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="夜色中的雪峰与星空，象征泰坦尼克号电影中的冰冷海面">
+          <div class="card-body">
+            <span class="badge">主线索</span>
+            <h3>跨越阶层的相遇</h3>
+            <p>杰克与罗丝的爱情是影片的情感引擎。从救下跳海少女、甲板速写，到船头“我是世界之王”的经典画面，导演用光影与构图将两个阶层的人物并置在同一张画面上，让爱情成为对船体系等级秩序的温柔反叛。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1518806118471-f28b20a1d79d?auto=format&fit=crop&w=700&q=70" alt="经典钟楼机芯特写，呼应泰坦尼克号电影中的机械与时间意象">
+          <div class="card-body">
+            <span class="badge">灾难线</span>
+            <h3>撞击与沉没的二十二分钟</h3>
+            <p>4月14日深夜，瞭望员在无月之夜发现冰山。船体右舷被划开数道破口，海水灌入锅炉舱。救生艇数量仅够半数乘客——这个冰冷的事实，让“头等舱先上船”的规则成为全片最残酷的旁白。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1520472037886-8c2f0a5b6a9f?auto=format&fit=crop&w=700&q=70" alt="黄昏时分的海面剪影，对应泰坦尼克号电影结尾的沉船余波">
+          <div class="card-body">
+            <span class="badge">尾声</span>
+            <h3>老年罗丝的回忆</h3>
+            <p>84年后，年迈的罗丝将“海洋之心”投入大海。影片用一个开放式结尾，让她在梦境中重返灯火辉煌的大厅，与杰克重逢。这段关于记忆与告白的收束，让灾难叙事获得超越生死的温度。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 沉船史实 -->
+  <section id="history" class="bg-tint">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Historical Context</span>
+        <h2>从沉船史实到银幕再现</h2>
+        <p>泰坦尼克号电影并非凭空虚构。卡梅隆参照了1912年的调查报告、幸存者证词与残骸勘探资料，把真实人物与虚构角色置于同一条时间线上。理解这段史实，才能读懂影片里每一处看似偶然的选择。</p>
+      </div>
+
+      <ol class="timeline reveal">
+        <li>
+          <time datetime="1909">1909年</time>
+          <h3>两艘 Olympia 级巨轮开工</h3>
+          <p>白星航运公司为争夺大西洋航线提供建造计划，泰坦尼克号与其姊妹船在贝尔法斯特船厂下水。设计师强调豪华与体量，救生设备的配置则依照当时的旧规。</p>
+        </li>
+        <li>
+          <time datetime="1912-04-10">1912年4月10日</time>
+          <h3>南安普敦首航</h3>
+          <p>船上载有二千余名乘客与船员，从英国出发，途经法国瑟堡与爱尔兰昆斯敦，驶向纽约。头等舱的餐厅与楼梯，三等舱的集体铺位，构成了银幕上鲜明的对照。</p>
+        </li>
+        <li>
+          <time datetime="1912-04-14">1912年4月14日 23:40</time>
+          <h3>冰山撞击</h3>
+          <p>瞭望台接到警讯，转舵已无法避让。船体被划开长口，多个水密舱进水。影片用近二十分钟的段落，逐步拍出倾斜、断电与人群的失控。</p>
+        </li>
+        <li>
+          <time datetime="1912-04-15">1912年4月15日 02:20</time>
+          <h3>船体断裂沉没</h3>
+          <p>船身从船尾翘起，在灯光熄灭后沉入四千米海底。当天清晨，卡帕西亚号赶到救起幸存者。这场灾难成为国际海上安全规则改革的转折点。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 幕后制作 -->
+  <section id="production" class="bg-white">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Behind the Scenes</span>
+        <h2>泰坦尼克号电影的幕后制作</h2>
+        <p>为了拍摄这部海难题材，制作团队在墨西哥罗萨里托建造了近乎原尺寸的船体布景，并建造了一个可容纳大量水位的巨大水箱。影片的沉船段落采用了大规模实景与小比例模型结合的方式，兼顾了宏观气势与细节真实。</p>
+      </div>
+
+      <div class="grid-cards">
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="老式电影放映机与胶片，呼应泰坦尼克号电影的拍摄工艺">
+          <div class="card-body">
+            <span class="badge">实景布景</span>
+            <h3>原尺寸船体与巨大水箱</h3>
+            <p>船体一侧被完整搭建，甲板、楼梯与大厅得以实拍。拍摄沉船时，布景倾斜入水，演员需要长时间浸泡在低温水中完成表演，许多镜头一次成型。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="摄影棚内的电影摄影机设备，对应泰坦尼克号电影的摄制现场">
+          <div class="card-body">
+            <span class="badge">技术突破</span>
+            <h3>数字特效与水下镜头</h3>
+            <p>影片动用了当时前沿的数字技术处理海水、烟雾与人潮，将模型、实景与计算机生成画面衔接。即便在今日回看，船体断裂与烟囱坠海的段落依然具备说服力。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="蓝色海水与浪花特写，表现泰坦尼克号电影中的海洋场景">
+          <div class="card-body">
+            <span class="badge">演员塑造</span>
+            <h3>角色与表演的双重难度</h3>
+            <p>莱昂纳多·迪卡普里奥与凯特·温斯莱特在拍摄中反复完成涉水与高空镜头。温斯莱特亲自完成多数潜水段落，而迪卡普里奥则用轻快的少年气为沉重的灾难线提供了温度。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 音乐与台词 -->
+  <section id="music" class="bg-tint">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Sound &amp; Lines</span>
+        <h2>音乐与经典台词：泰坦尼克号电影的声音记忆</h2>
+        <p>由詹姆斯·霍纳谱写的配乐，用风笛、弦乐与人声构建了影片的双重气质：前半段轻快、流动，后半段则沉入悲怆与寂静。主题曲《My Heart Will Go On》由席琳·迪翁演唱，成为整部泰坦尼克号电影最广为流传的声音标签。</p>
+      </div>
+
+      <div class="quote-grid">
+        <blockquote class="reveal">
+          “你跳，我也跳。”
+          <cite>—— 杰克与罗丝的约定</cite>
+        </blockquote>
+        <blockquote class="reveal">
+          “我是世界之王！”
+          <cite>—— 船头甲板上的呼喊</cite>
+        </blockquote>
+        <blockquote class="reveal">
+          “赢得一张船票，是我一生中最幸运的事。”
+          <cite>—— 杰克的道别</cite>
+        </blockquote>
+        <blockquote class="reveal">
+          “我永远不会放弃。”
+          <cite>—— 罗丝对生命的承诺</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影解读 -->
+  <section id="notes" class="bg-white">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Film Notes</span>
+        <h2>泰坦尼克号电影观影解读专栏</h2>
+        <p>从故事结构、人物弧光到镜头语言，泰坦尼克号电影留下了大量值得反复讨论的细节。下面的内容按主题归类，你可以通过标签筛选或搜索关键词，快速找到感兴趣的解读。</p>
+      </div>
+
+      <div class="filter-bar reveal">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="角色" aria-pressed="false">角色</button>
+        <button class="chip" data-filter="镜头" aria-pressed="false">镜头</button>
+        <button class="chip" data-filter="主题" aria-pressed="false">主题</button>
+        <button class="chip" data-filter="细节" aria-pressed="false">细节</button>
+        <div class="search-wrap">
+          <label for="searchInput" class="hint" style="position:absolute;left:-9999px">搜索解读文章</label>
+          <input id="searchInput" type="search" placeholder="搜索：罗丝 / 冰山 / 音乐…" autocomplete="off">
+        </div>
+      </div>
+      <p class="hint reveal" id="resultHint" aria-live="polite">共 6 篇解读</p>
+
+      <div class="article-list" id="articleList">
+        <article class="article" data-tags="角色" data-title="罗丝的反叛与自我觉醒">
+          <span class="meta">角色</span>
+          <h3>罗丝的反叛与自我觉醒</h3>
+          <p>罗丝并不是等待被拯救的少女。她质疑婚约、拒绝被规训，也在灾难中主动选择返回船舱。泰坦尼克号电影让她的成长线索贯穿始终：从被动服从到主动决定自己的命运，这一转变比爱情本身更持久。</p>
+          <div class="tools">
+            <button class="tool like" aria-pressed="false">♥ 点赞 <span class="count">128</span></button>
+            <button class="tool save" aria-pressed="false">☆ 收藏</button>
+            <button class="tool copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tags="镜头" data-title="船头想象与长镜头调度">
+          <span class="meta">镜头</span>
+          <h3>船头想象与长镜头调度</h3>
+          <p>船头甲板上的“我是世界之王”是全片最有传播力的镜头之一。摄影机环绕人物运动，海风、逆光与开阔海面共同构成一种解放感，与随后舱内的对称构图形成对照，预示自由与秩序之间的张力。</p>
+          <div class="tools">
+            <button class="tool like" aria-pressed="false">♥ 点赞 <span class="count">96</span></button>
+            <button class="tool save" aria-pressed="false">☆ 收藏</button>
+            <button class="tool copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tags="主题" data-title="阶层、体面与生存权">
+          <span class="meta">主题</span>
+          <h3>阶层、体面与生存权</h3>
+          <p>影片没有回避救生艇分配中的等级差异。三等舱被铁栅门阻隔的画面，让灾难变成社会结构的放大器。泰坦尼克号电影用群像镜头呈现不同舱位乘客的反应，使爱情故事始终扎根于具体的时代环境。</p>
+          <div class="tools">
+            <button class="tool like" aria-pressed="false">♥ 点赞 <span class="count">174</span></button>
+            <button class="tool save" aria-pressed="false">☆ 收藏</button>
+            <button class="tool copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tags="细节" data-title="速写本与海洋之心的意象">
+          <span class="meta">细节</span>
+          <h3>速写本与海洋之心的意象</h3>
+          <p>杰克的速写本是他身份的证明，也是两人情感的载体。戴与不戴“海洋之心”的选择，分别对应被物化的婚姻与真实的心意。影片借这两件物品完成了一次关于“价值”的对照叙述。</p>
+          <div class="tools">
+            <button class="tool like" aria-pressed="false">♥ 点赞 <span class="count">83</span></button>
+            <button class="tool save" aria-pressed="false">☆ 收藏</button>
+            <button class="tool copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tags="角色" data-title="乐队与船员的群像选择">
+          <span class="meta">角色</span>
+          <h3>乐队与船员的群像选择</h3>
+          <p>最后时刻仍坚持演奏的乐队、留守驾驶台的舵手，是影片对普通人的致敬。这些角色没有台词，却通过动作传递出职业尊严。泰坦尼克号电影由此从个体爱情扩展到群体抉择。</p>
+          <div class="tools">
+            <button class="tool like" aria-pressed="false">♥ 点赞 <span class="count">61</span></button>
+            <button class="tool save" aria-pressed="false">☆ 收藏</button>
+            <button class="tool copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tags="镜头 主题" data-title="冰海夜色与声音的留白">
+          <span class="meta">镜头 · 主题</span>
+          <h3>冰海夜色与声音的留白</h3>
+          <p>沉船段落中，配乐被大量抽离，只留下呼救、水流与金属断裂的声响。这种留白让观众直面恐惧本身。当思念主题再次响起，影片完成了从灾难到记忆的过渡，也使结尾的梦境更具宿命感。</p>
+          <div class="tools">
+            <button class="tool like" aria-pressed="false">♥ 点赞 <span class="count">112</span></button>
+            <button class="tool save" aria-pressed="false">☆ 收藏</button>
+            <button class="tool copy">复制链接</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="article-list" id="emptyStateWrap" hidden>
+        <p class="empty-state" id="emptyState">没有找到匹配的内容，试试调整关键词或切换标签。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta">
+    <div class="container">
+      <div class="cta reveal">
+        <div>
+          <h2>把这一夜的记忆留在身旁</h2>
+          <p>泰坦尼克号电影之所以历久弥新，是因为它既是一部关于灾难的史诗，也是一份关于“如何在有限时间里好好告别”的答卷。收藏本页，随时回到那片冰海与灯火。</p>
+        </div>
+        <button class="btn btn-primary" id="shareBtn">分享这份观影档案</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-tint">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">FAQ</span>
+        <h2>泰坦尼克号电影常见问题</h2>
+        <p>以下整理了观众在搜索和讨论泰坦尼克号电影时最常提出的问题，涵盖片长、奖项、剧情与观看建议。</p>
+      </div>
+
+      <div class="faq reveal">
+        <div class="faq-item" data-open="false">
+          <button type="button" aria-expanded="false">泰坦尼克号电影有多长、适合什么年龄段观看？
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-panel"><p>影片时长约3小时14分，包含灾难场面、被迫跳海与昏暗场景，建议12岁以上观众在家长陪同下观看。影片整体节奏前松后紧，后半段情绪强度较高。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button type="button" aria-expanded="false">这部电影获得了哪些重要奖项？
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-panel"><p>影片在第70届奥斯卡金像奖上获得11项奖项，涵盖最佳影片、最佳导演、最佳摄影、最佳剪辑、最佳原创配乐与最佳歌曲等，是影史上的重要纪录之一。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button type="button" aria-expanded="false">杰克和罗丝是真实历史人物吗？
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-panel"><p>两位主角为虚构人物，但他们置于真实历史背景之中。影片中的部分群像配角取材于真实乘客与船员，沉船时间线与主要事件均沿用史料。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button type="button" aria-expanded="false">结尾的梦境是什么意思？
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-panel"><p>结尾让老年罗丝重返大厅，见到的多是当年遇难或离散的人们。这个段落被普遍理解为她在生命尽头与记忆和解：她选择以最盛大的方式告别，而非遗忘。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button type="button" aria-expanded="false">主题曲在哪里出现？
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-panel"><p>主题曲旋律贯穿全片，融入配乐的多个变奏。片尾完整演唱版由席琳·迪翁献唱，与人声吟唱、风笛独奏共同构成影片的声音主线。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>泰坦尼克号电影</h3>
+        <p style="font-size:.9rem">一个专注于泰坦尼克号电影的影迷档案站，搜集剧情、史实、幕后与观影解读，陪你重温那片冰海上的爱与勇气。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">影片概览</a></li>
+          <li><a href="#history">沉船史实</a></li>
+          <li><a href="#production">幕后制作</a></li>
+          <li><a href="#music">音乐与台词</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门标签</h3>
+        <ul>
+          <li><a href="#notes">詹姆斯·卡梅隆</a></li>
+          <li><a href="#notes">我心永恒</a></li>
+          <li><a href="#notes">沉船电影</a></li>
+          <li><a href="#faq">泰坦尼克号剧情</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于</h3>
+        <ul>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#cta">分享档案</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 泰坦尼克号电影 影迷档案 · 内容为影评与资料整理</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "泰坦尼克号电影",
+  "alternateName": "泰坦尼克号电影影迷档案",
+  "description": "泰坦尼克号电影专题：剧情、沉船史实、幕后制作、音乐与台词、观影解读与常见问题。",
+  "inLanguage": "zh-CN",
+  "url": "https://example.com/titanic-movie",
+  "publisher": {
+    "@type": "Organization",
+    "name": "泰坦尼克号电影 影迷档案"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "泰坦尼克号",
+    "alternateName": "Titanic",
+    "director": {"@type": "Person", "name": "詹姆斯·卡梅隆"},
+    "datePublished": "1997-12-19",
+    "genre": ["爱情", "灾难", "剧情"],
+    "actor": [
+      {"@type": "Person", "name": "莱昂纳多·迪卡普里奥"},
+      {"@type": "Person", "name": "凯特·温斯莱特"}
+    ]
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 标签筛选 + 搜索过滤 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#articleList .article'));
+  var searchInput = document.getElementById('searchInput');
+  var resultHint = document.getElementById('resultHint');
+  var emptyWrap = document.getElementById('emptyStateWrap');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(a){
+      var tags = (a.getAttribute('data-tags') || '');
+      var text = (a.getAttribute('data-title') + ' ' + a.textContent).toLowerCase();
+      var tagOk = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var kwOk = (!kw) || text.indexOf(kw) > -1;
+      var ok = tagOk && kwOk;
+      a.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    resultHint.textContent = '共 ' + visible + ' 篇解读' + (activeFilter === 'all' ? '' : '（标签：' + activeFilter + '）');
+    emptyWrap.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 / 收藏 / 复制 ---------- */
+  document.querySelectorAll('.tool.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      if(pressed){
+        countEl.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        showToast('已取消点赞');
+      }else{
+        countEl.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        showToast('感谢点赞，已记入你的观影清单');
+      }
+    });
+  });
+
+  document.querySelectorAll('.tool.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏这篇泰坦尼克号电影解读');
+      }
+    });
+  });
+
+  document.querySelectorAll('.tool.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0];
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+      }
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('button');
+    btn.addEventListener('click', function(){
+      var open = item.getAttribute('data-open') === 'true';
+      item.setAttribute('data-open', open ? 'false' : 'true');
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+    });
+  });
+
+  /* ---------- 分享提示 ---------- */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var data = { title: document.title, text: '泰坦尼克号电影观影档案：剧情、史实与幕后', url: location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){ showToast('已取消分享'); });
+    }else{
+      showToast('分享链接：' + location.href.split('#')[0]);
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 滚动显现动画 ---------- */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    revealEls.forEach(function(el){ io.observe(el); });
+  }else{
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = document.querySelectorAll('main section[id]');
+  var navAs = document.querySelectorAll('.nav-links a');
+  function syncNav(){
+    var pos = window.scrollY + 140;
+    var current = '';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos){ current = s.id; }
+    });
+    navAs.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
